@@ -1,11 +1,15 @@
 ## Hi there 👋
-
+Aspiring Software Developer.
+Welcome to my GitHub profile!
+I am a Student learning Java and D.S.A.
+My interests are Software  Development and Programming.
+Thanks for visiting my profile!
 <!--
 **sameer31174/sameer31174** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- 🔭 Aspire in Software
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
